@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Register - AgroIntel</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:30px;
+    background:
+    linear-gradient(rgba(0,0,0,0.55),rgba(0,0,0,0.55)),
+    url('https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=1920&q=100');
+    background-size:cover;
+    background-position:center;
+}
+
+/* Main Container */
+.container{
+    width:100%;
+    max-width:1350px;
+    display:grid;
+    grid-template-columns:1fr 470px;
+    gap:30px;
+    align-items:center;
+}
+
+/* Left Side */
+.left-content{
+    color:white;
+    padding:20px;
+}
+
+.logo{
+    font-size:42px;
+    font-weight:700;
+    margin-bottom:60px;
+}
+
+.logo span{
+    color:#4ade80;
+}
+
+.tag{
+    color:#86efac;
+    font-size:15px;
+    margin-bottom:18px;
+    letter-spacing:1px;
+}
+
+.left-content h1{
+    font-size:72px;
+    line-height:1.1;
+    margin-bottom:25px;
+    font-weight:700;
+}
+
+.left-content p{
+    max-width:520px;
+    font-size:22px;
+    line-height:1.7;
+    color:#e5e7eb;
+    margin-bottom:45px;
+}
+
+/* Features */
+.features{
+    display:flex;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+.feature-box{
+    width:140px;
+    text-align:center;
+    color:white;
+}
+
+.icon{
+    width:65px;
+    height:65px;
+    margin:auto;
+    border-radius:16px;
+    background:rgba(255,255,255,0.12);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:28px;
+    margin-bottom:12px;
+    backdrop-filter:blur(6px);
+}
+
+.feature-box h4{
+    font-size:18px;
+    font-weight:500;
+}
+
+/* Register Card */
+.register-card{
+    background:rgba(255,255,255,0.96);
+    padding:45px 35px;
+    border-radius:28px;
+    box-shadow:0 20px 50px rgba(0,0,0,0.18);
+}
+
+.top-icon{
+    width:80px;
+    height:80px;
+    margin:auto;
+    border-radius:50%;
+    background:#ecfdf5;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:36px;
+    margin-bottom:18px;
+}
+
+.register-card h2{
+    text-align:center;
+    font-size:40px;
+    color:#111827;
+    margin-bottom:10px;
+}
+
+.sub-text{
+    text-align:center;
+    color:#6b7280;
+    font-size:16px;
+    margin-bottom:28px;
+}
+
+/* Inputs */
+.input-group{
+    margin-bottom:18px;
+}
+
+.input-group input{
+    width:100%;
+    padding:15px 18px;
+    border:1px solid #d1d5db;
+    border-radius:12px;
+    font-size:16px;
+    outline:none;
+}
+
+.input-group input:focus{
+    border-color:#22c55e;
+}
+
+/* Button */
+.register-btn{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:12px;
+    background:#16a34a;
+    color:white;
+    font-size:18px;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.register-btn:hover{
+    background:#15803d;
+}
+
+/* Divider */
+.divider{
+    text-align:center;
+    color:#9ca3af;
+    margin:22px 0;
+    position:relative;
+}
+
+.divider:before,
+.divider:after{
+    content:"";
+    position:absolute;
+    top:50%;
+    width:40%;
+    height:1px;
+    background:#e5e7eb;
+}
+
+.divider:before{ left:0; }
+.divider:after{ right:0; }
+
+/* Google Button */
+.google-btn{
+    width:100%;
+    padding:14px;
+    border:1px solid #d1d5db;
+    border-radius:12px;
+    background:white;
+    font-size:16px;
+    cursor:pointer;
+}
+
+/* Bottom Link */
+.bottom-link{
+    text-align:center;
+    margin-top:25px;
+    color:#6b7280;
+}
+
+.bottom-link a{
+    text-decoration:none;
+    color:#16a34a;
+    font-weight:600;
+}
+
+/* Responsive */
+@media(max-width:1000px){
+
+.container{
+    grid-template-columns:1fr;
+}
+
+.left-content{
+    text-align:center;
+}
+
+.left-content p{
+    margin:auto;
+    margin-bottom:35px;
+}
+
+.features{
+    justify-content:center;
+}
+
+.left-content h1{
+    font-size:50px;
+}
+
+}
+
+@media(max-width:600px){
+
+body{
+    padding:15px;
+}
+
+.left-content h1{
+    font-size:38px;
+}
+
+.left-content p{
+    font-size:18px;
+}
+
+.register-card{
+    padding:30px 20px;
+}
+
+.register-card h2{
+    font-size:30px;
+}
+
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Left Side -->
+    <div class="left-content">
+
+        <div class="logo">🌱 Agro<span>Intel</span></div>
+
+        <div class="tag">JOIN OUR COMMUNITY</div>
+
+        <h1>Grow Better,<br>Live Better</h1>
+
+        <p>
+            Create your account and explore smart agriculture solutions
+            with AgroIntel platform.
+        </p>
+
+        </div>
+
+    </div>
+
+    <!-- Register Card -->
+    <div class="register-card">
+
+        <div class="top-icon">🌱</div>
+
+        <h2>Create Account</h2>
+
+        <p class="sub-text">
+            Join AgroIntel and be a part of smart farming future.
+        </p>
+
+        <div class="input-group">
+            <input type="text" placeholder="Username">
+        </div>
+
+        <div class="input-group">
+            <input type="email" placeholder="Gmail">
+        </div>
+
+        <div class="input-group">
+            <input type="password" placeholder="Password">
+        </div>
+
+        <button class="register-btn">Register</button>
+
+        <div class="divider">or</div>
+
+        <button class="google-btn">🔍 Register with Google</button>
+
+        <div class="bottom-link">
+            Already have an account?
+            <a href="login.html">Login</a>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
