@@ -1,0 +1,1 @@
+# TriCode_Sqaud.--AgroIntel-AI-for-Smart-Agriculture
